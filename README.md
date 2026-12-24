@@ -9,6 +9,7 @@
 <!-- MEETING_TABLE_START -->
 | 📅 会议日期 | 📌 主题 | 👤 主讲人 | 📊 PPT | 📄 相关论文 | 📝 会议纪要 | 其他资料 |
 |--------|------|--------|-----|---------|----------|----------|
+| - | - | - | - | - | - |  |
 | 2026-12-02/2026-12-17 | Skills self-evolving | 张雨阳 | [Slides](group-meetings/20261202_skillsEvolve/slides.pdf) | [SkillAdam](https://arxiv.org/abs/2609.08944)<br>[MemRL](https://arxiv.org/abs/2601.03192) | [Notes](group-meetings/20261202_skillsEvolve/notes.pdf) |  |
 | 2026-11-19 | PDEmodel | 张欣宇 | [Slides](group-meetings/20261126_PDEmodel/slides.pdf) | [Exact Maxwell](https://arxiv.org/abs/2605.20514)<br>[Lagrangian Models of PDEs](https://arxiv.org/abs/2605.07157) | [Notes](group-meetings/20261126_PDEmodel/notes.pdf) |  |
 | 2026-11-19 | HydroGym | 陈力豪 | [Slides](group-meetings/20261119_HydroGym/slides.pdf) | [HydroGym](https://www.nature.com/articles/s41586-026-10917-6) | [Notes](group-meetings/20261119_HydroGym/notes.pdf) |  |
