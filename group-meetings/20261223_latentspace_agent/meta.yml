@@ -1,1 +1,8 @@
-
+date: 2026-12-23
+topic: Agent in latent space
+speaker: 张凯译
+papers: 
+  - title: Agent Debate
+    url: https://arxiv.org/abs/2310.06272
+  - title: LatentMAS
+    url: https://arxiv.org/abs/2511.20639
