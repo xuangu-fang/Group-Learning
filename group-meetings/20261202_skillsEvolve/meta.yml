@@ -1,1 +1,8 @@
-
+date: 2026-12-02/2026-12-17
+topic: Skills self-evolving
+speaker: 张雨阳
+papers: 
+  - title: SkillAdam
+    url: https://arxiv.org/abs/2609.08944
+  - title: MemRL
+    url: https://arxiv.org/abs/2601.03192
