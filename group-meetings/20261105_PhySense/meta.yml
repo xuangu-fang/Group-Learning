@@ -1,1 +1,8 @@
-
+date: 2026-11-05
+topic: Sense Opt
+speaker: 张凯译
+papers: 
+  - title: PhySense
+    url: https://arxiv.org/abs/2505.18190
+  - title: DyPSI
+    url: https://arxiv.org/abs/2611.06280
