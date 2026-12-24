@@ -9,6 +9,7 @@
 <!-- MEETING_TABLE_START -->
 | 📅 会议日期 | 📌 主题 | 👤 主讲人 | 📊 PPT | 📄 相关论文 | 📝 会议纪要 | 其他资料 |
 |--------|------|--------|-----|---------|----------|----------|
+| - | - | - | - | - | - |  |
 | 2026-11-05 | Sense Opt | 张凯译 | [Slides](group-meetings/20261105_PhySense/slides.pdf) | [PhySense](https://arxiv.org/abs/2505.18190)<br>[DyPSI](https://arxiv.org/abs/2611.06280) | [Notes](group-meetings/20261105_PhySense/notes.pdf) |  |
 | 2026-10-29 | Agent for small model | 张凯译 | [Slides](group-meetings/20261029_Agent%20for%20small%20model/slides.pdf) | [TS agent](https://arxiv.org/html/2508.13915v1)<br>[TimeEvo](https://arxiv.org/abs/2609.27277)<br>[TIMEVOLVE](https://arxiv.org/abs/2609.24862)<br>[4KAgent](https://arxiv.org/abs/2507.07105)<br>[AI-SC](https://arxiv.org/abs/2607.12122)<br>[PINNMorph](https://arxiv.org/abs/2609.32685) | [Notes](group-meetings/20261029_Agent%20for%20small%20model/notes.pdf) |  |
 | 2026-10-22 | Agents Self-Envolving | 张雨阳 | [Slides](group-meetings/20261022_Agent%20Envolving/slides.pdf) | [A survey](https://arxiv.org/abs/2507.21046)<br>[Reflexion](https://arxiv.org/abs/2303.11366)<br>[Prompt Optimization](https://arxiv.org/abs/2305.03495)<br>[TextGrad](https://arxiv.org/abs/2406.07496)<br>[ReasoningBank](https://arxiv.org/abs/2509.25140) | [Notes](group-meetings/20261022_Agent%20Envolving/notes.pdf) |  |
