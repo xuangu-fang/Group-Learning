@@ -9,7 +9,7 @@
 <!-- MEETING_TABLE_START -->
 | 📅 会议日期 | 📌 主题 | 👤 主讲人 | 📊 PPT | 📄 相关论文 | 📝 会议纪要 | 其他资料 |
 |--------|------|--------|-----|---------|----------|----------|
-| - | - | - | - | - | - |  |
+| 2026-11-19 | PDEmodel | 张欣宇 | - | [Exact Maxwell](https://arxiv.org/abs/2605.20514)<br>[Lagrangian Models of PDEs](https://arxiv.org/abs/2605.07157) | - |  |
 | 2026-11-19 | HydroGym | 陈力豪 | [Slides](group-meetings/20261119_HydroGym/slides.pdf) | [HydroGym](https://www.nature.com/articles/s41586-026-10917-6) | [Notes](group-meetings/20261119_HydroGym/notes.pdf) |  |
 | 2026-11-05 | Sense Opt | 陈烨 | [Slides](group-meetings/20261105_PhySense/slides.pdf) | [PhySense](https://arxiv.org/abs/2505.18190)<br>[DyPSI](https://arxiv.org/abs/2611.06280) | [Notes](group-meetings/20261105_PhySense/notes.pdf) |  |
 | 2026-10-29 | Agent for small model | 张凯译 | [Slides](group-meetings/20261029_Agent%20for%20small%20model/slides.pdf) | [TS agent](https://arxiv.org/html/2508.13915v1)<br>[TimeEvo](https://arxiv.org/abs/2609.27277)<br>[TIMEVOLVE](https://arxiv.org/abs/2609.24862)<br>[4KAgent](https://arxiv.org/abs/2507.07105)<br>[AI-SC](https://arxiv.org/abs/2607.12122)<br>[PINNMorph](https://arxiv.org/abs/2609.32685) | [Notes](group-meetings/20261029_Agent%20for%20small%20model/notes.pdf) |  |
