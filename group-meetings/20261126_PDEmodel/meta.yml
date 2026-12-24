@@ -1,1 +1,8 @@
-
+date: 2026-11-19
+topic: PDEmodel
+speaker: 张欣宇
+papers: 
+  - title: Exact Maxwell
+    url: https://arxiv.org/abs/2605.20514
+  - title: Lagrangian Models of PDEs
+    url: https://arxiv.org/abs/2605.07157
